@@ -19,19 +19,19 @@ It can assign a random MAC address or use a user-specified MAC address.
 ### Assign a specific MAC address
 
 ```bash
-sudo python3 my_mac_changer.py -i eth0 -m 00:11:22:33:44:55
+sudo python3 mac_changer.py -i eth0 -m 00:11:22:33:44:55
 ```
 
 ### Assign a random MAC address
 
 ```bash
-sudo python3 my_mac_changer.py -i wlan0
+sudo python3 mac_changer.py -i wlan0
 ```
 
 ### Show help menu
 
 ```bash
-python3 my_mac_changer.py --help
+python3 mac_changer.py --help
 ```
 
 ---
@@ -88,3 +88,4 @@ Operation Is Success!
 ---
 
 **Important:** Changing your MAC address may be restricted on some networks. Use responsibly according to local laws and network policies.
+
